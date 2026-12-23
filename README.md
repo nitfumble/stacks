@@ -66,6 +66,11 @@ STACKS runs its own copy of **slskd**, a Soulseek program. Its web page (Run Pip
 **Open web UI**) asks for a login: your Soulseek username and password. If you already run
 slskd yourself, close it before you use STACKS.
 
+Many Soulseek users give people who share nothing a low priority. **Settings › Sharing**
+chooses what you share (your music library and any other music folders), how many people
+can download from you at once and an upload speed limit. Other users see only a shared
+folder's name, never its full path.
+
 ## Updating
 
 When a new version is out, STACKS shows an **Update available** badge at the top of its
